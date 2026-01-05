@@ -1,0 +1,6 @@
+# 1. You can download all the needed packages using 'pip install -r requirements.txt'
+
+pandas
+undetected-chromedriver
+openpyxl
+selenium
