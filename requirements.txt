@@ -2,5 +2,7 @@
 
 pandas
 undetected-chromedriver
+webdriver-manager
 openpyxl
 selenium
+setuptools

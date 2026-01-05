@@ -14,12 +14,14 @@
 #### We will obviously need an IDE to run this in, hopefully you have VSCODE.
 
 #### Option 1. 
-#### Pull request.. if you're doing this, I'm fairly certian you don't need further explanation - just make sure to download the packages in the requirements.txt file.
+#### Pull request.. if you're doing this, I'm fairly certain you don't need further explanation - just make sure to download the packages in the requirements.txt file, as well as the chromedriver below.
 
 #### Option 2. 
 #### Quite literally download (or copy and paste) all of these files into a folder you create on your desktop. This might be a bit more archaic, but you will probably understand a bit more about the program. You will still need to install the packages in the requirements.txt file which you can do using 'pip install -r requirements.txt', or by installing them one by one as errors pop up. I would recommend using a virtual environment as well.
 
 ### Chromedriver installation - 
+#### Make sure you have chrome installed and updated to the latest version/
+
 #### The main installation that cannot be found in the requirements.txt file is the chromedriver. Installation steps for that are as follows - 
 #### 1. Navigate to https://googlechromelabs.github.io/chrome-for-testing/#stable and find the section of drivers under Stable
 #### 2. Locate the chromedriver under the column 'Binary' and find the win64 version under 'platform'
